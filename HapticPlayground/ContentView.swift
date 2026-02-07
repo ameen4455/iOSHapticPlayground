@@ -21,6 +21,11 @@ struct ContentView: View {
                 .tabItem {
                     Label("Core", systemImage: "waveform.path")
                 }
+
+            SwiftUIHapticsView()
+                .tabItem {
+                    Label("SwiftUI", systemImage: "swift")
+                }
         }
     }
 }
